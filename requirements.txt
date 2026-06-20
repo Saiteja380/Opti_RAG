@@ -1,0 +1,18 @@
+# Core API & Routing
+fastapi==0.110.0
+uvicorn==0.27.1
+pydantic==2.6.3
+
+# Data Ingestion & Computer Vision
+pymupdf==1.23.26
+opencv-python==4.9.0.80
+pytesseract==0.3.10
+
+# Vector DB & Embeddings
+chromadb==0.4.24
+sentence-transformers==2.5.1
+
+# LLM Engine & UI
+ollama==0.1.7
+streamlit==1.32.0
+python-dotenv==1.0.1
